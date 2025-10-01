@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>SMKN 4 Tasikmalaya</title>
+
+  <!-- ✅ Pakai Bootstrap dari vendor lokal -->
+  <link rel="stylesheet" href="vendor/bs/bs.min.css">
+
+
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="index.html">
+        <img src="img/logo.png" alt="Logo" width="30" class="me-2"> SMKN 4 Tasikmalaya
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active fw-bold" href="index.html">Beranda</a></li>
+          <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+          <li class="nav-item"><a class="nav-link" href="jurusan.html">Jurusan</a></li>
+          <li class="nav-item"><a class="nav-link" href="fasilitas.html">Fasilitas</a></li>
+          <li class="nav-item"><a class="nav-link" href="berita.html">Berita</a></li>
+          <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+          <li class="nav-item dropdown">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" 
+                data-bs-toggle="dropdown" aria-expanded="false">
+                Lainnya
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#">Galeri</a></li>
+                <li><a class="dropdown-item" href="#">Ekstrakurikuler</a></li>
+                <li><a class="dropdown-item" href="#">Prestasi</a></li>
+              </ul>
+            </li>
+
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="text-center py-5 bg-primary text-white">
+    <div class="container">
+      <h1 class="fw-bold">SMKN 4 Tasikmalaya</h1>
+      <p class="lead">Mencetak lulusan unggul, berkarakter, dan siap kerja di era digital.</p>
+      <a href="tentang.html" class="btn btn-light me-2">Pelajari Lebih Lanjut</a>
+      <a href="kontak.html" class="btn btn-outline-light">Hubungi Kami</a>
+    </div>
+  </section>
+
+  <!-- ===== INFO BOX ===== -->
+  <section class="py-5">
+    <div class="container">
+      <div class="row g-4 text-center">
+        <div class="col-md-3">
+          <div class="p-4 bg-light rounded shadow-sm">
+            <h4>Jumlah Siswa</h4>
+            <p class="fw-bold fs-4">1116</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 bg-light rounded shadow-sm">
+            <h4>Jumlah Rombel</h4>
+            <p class="fw-bold fs-4">34</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 bg-light rounded shadow-sm">
+            <h4>Jumlah Guru</h4>
+            <p class="fw-bold fs-4">60</p>
+          </div>
+        </div>
+        <div class="col-md-3">
+          <div class="p-4 bg-light rounded shadow-sm">
+            <h4>Tenaga Administrasi</h4>
+            <p class="fw-bold fs-4">10</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-dark text-white text-center py-3 mt-5">
+    <div class="container">
+      <small>&copy; 2025 SMKN 4 Tasikmalaya. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <!-- ✅ Bootstrap JS lokal -->
+  <script src="vendor/bs/bootstrap.bundle.min.js"></script>
+</body>
+</html>
